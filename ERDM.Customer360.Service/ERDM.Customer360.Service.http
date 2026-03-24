@@ -1,0 +1,6 @@
+@ERDM.Customer360.Service_HostAddress = http://localhost:5184
+
+GET {{ERDM.Customer360.Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
